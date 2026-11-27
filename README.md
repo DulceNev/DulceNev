@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/michis.jpg" width="300" alt="Mis michis" />
+</p>
+
+<p align="center">
   Hola, soy <b>Dulce</b> ٩(ˊᗜˋ*)و ♡<br>
   Diseño y desarrollo interfaces, sobre todo páginas web y aplicaciones para PC.<br>
   Me gusta que lo que diseño tome vida al programarlo.
