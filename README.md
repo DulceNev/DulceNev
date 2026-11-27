@@ -4,14 +4,37 @@
 
 <h2 align="center">Donde el diseño se combina con el desarrollo 🎨🖥️🌸</h2>
 
-Hola, soy **Dulce** ₍^. .^₎Ⳋ. Diseño y desarrollo interfaces, sobre todo páginas web y aplicaciones para PC.
-Me gusta que lo que diseño tome vida al programarlo.
-
-- 🌸 Ahora estoy trabajando en: **Estudiar**
-- 📚 Aprendiendo: **Git & Github**
-
 <p align="center">
   <img src="https://img.shields.io/badge/Ilustración-da627d?style=for-the-badge" alt="Ilustración" />
   <img src="https://img.shields.io/badge/Desarrollo-8fa7f0?style=for-the-badge" alt="Desarrollo" />
   <img src="https://img.shields.io/badge/Creatividad-da627d?style=for-the-badge" alt="Creatividad" />
 </p>
+
+<p align="center">
+  Hola, soy <b>Dulce</b> ٩(ˊᗜˋ*)و ♡<br>
+  Diseño y desarrollo interfaces, sobre todo páginas web y aplicaciones para PC.<br>
+  Me gusta que lo que diseño tome vida al programarlo.
+</p>
+
+<p align="center">
+  🌸 Ahora estoy trabajando en: <b>Estudiar</b><br>
+  📚 Aprendiendo: <b>Git &amp; GitHub</b>
+</p>
+
+---
+
+<h3 align="center">🛠️ Herramientas</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-da627d?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-cb6897?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-bc6eb1?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Git-ad74cb?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-a27edb?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/VS_Code-9c8ce2?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-9599e9?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Clip_Studio_Paint-8fa7f0?style=for-the-badge&logo=clipstudiopaint&logoColor=white" alt="Clip Studio Paint" />
+</p>
+
+---
+
